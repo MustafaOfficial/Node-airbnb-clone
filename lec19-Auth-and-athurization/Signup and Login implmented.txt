@@ -1,5 +1,0 @@
-Signup and Login implmented
-
-Signup and login implmented through express-validator. Role base navbar
-visiblity added.User model added. Favorites for each user are implemented through an
-array of homeIds stored in the user document.
